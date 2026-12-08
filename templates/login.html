@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Welcome | Login</title>
+      <style>
+         * {
+            box-sizing: border-box;
+         }
+
+         body {
+            min-height: 100vh;
+            margin: 0;
+            display: grid;
+            place-items: center;
+            padding: 24px;
+            color: #172033;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background:
+               radial-gradient(ellipse at 15% 15%, rgba(119, 133, 255, 0.28), transparent 35%),
+               linear-gradient(135deg, #eef2ff, #f8faff 55%, #e8f7ff);
+         }
+
+         .login-card {
+            width: min(100%, 420px);
+            padding: 42px;
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            border-radius: 24px;
+            background: rgba(255, 255, 255, 0.88);
+            box-shadow: 0 24px 70px rgba(47, 64, 120, 0.16);
+         }
+
+         .eyebrow {
+            margin: 0 0 10px;
+            color: #5b65d8;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+         }
+
+         h1 {
+            margin: 0;
+            font-size: clamp(1.8rem, 6vw, 2.2rem);
+            letter-spacing: -0.04em;
+         }
+
+         .description {
+            margin: 12px 0 30px;
+            color: #667085;
+            line-height: 1.6;
+         }
+
+         label {
+            display: block;
+            margin-bottom: 9px;
+            font-size: 0.92rem;
+            font-weight: 600;
+         }
+
+         input[type="text"] {
+            width: 100%;
+            min-height: 50px;
+            padding: 0 15px;
+            border: 1px solid #d9deeb;
+            border-radius: 12px;
+            outline: none;
+            background: #fff;
+            color: #172033;
+            font: inherit;
+            transition: border-color 160ms ease, box-shadow 160ms ease;
+         }
+
+         input[type="text"]::placeholder {
+            color: #a0a8b8;
+         }
+
+         input[type="text"]:focus {
+            border-color: #6875e5;
+            box-shadow: 0 0 0 4px rgba(104, 117, 229, 0.14);
+         }
+
+         input[type="submit"] {
+            width: 100%;
+            min-height: 50px;
+            margin-top: 20px;
+            border: 0;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #6875e5, #805bd4);
+            color: #fff;
+            font: inherit;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 10px 20px rgba(104, 117, 229, 0.24);
+            transition: transform 160ms ease, box-shadow 160ms ease;
+         }
+
+         input[type="submit"]:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 24px rgba(104, 117, 229, 0.3);
+         }
+
+         input[type="submit"]:focus-visible {
+            outline: 3px solid #aeb5ff;
+            outline-offset: 3px;
+         }
+
+         @media (max-width: 480px) {
+            .login-card {
+               padding: 32px 24px;
+            }
+         }
+      </style>
+   </head>
+   <body>
+      <main class="login-card">
+         <p class="eyebrow">Flask Routing</p>
+         <h1>Welcome</h1>
+         <p class="description">Enter your name to continue to your welcome page.</p>
+         <form action="http://localhost:5000/login" method="post">
+            <label for="nm">Nama Anda</label>
+            <input id="nm" type="text" name="nm" placeholder="Masukkan Nama Anda" autocomplete="name" />
+            <input type="submit" value="Continue" />
+         </form>
+      </main>
+   </body>
+</html>
